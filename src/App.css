@@ -1,0 +1,47 @@
+body {
+  background-color: #f9fafb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2563eb;
+  margin-top: 12px;
+}
+
+.section-title {
+  margin-top: 20px;
+  color: #334155;
+}
+
+.hobby-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.hobby-list li {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 8px 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.highlight {
+  color: #9333ea;
+}
+
